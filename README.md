@@ -1,7 +1,7 @@
 A simple Java application that counts vowels in a text string.
 ## Requirements
-- Java 21
-- Maven 3.9.6
+- Java 24
+- Maven 3.10.1
 ## Build the application
 ```bash
 mvn clean compile
