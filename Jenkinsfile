@@ -27,11 +27,11 @@ pipeline {
             // Defines the operations performed during the Check Tools stage.
             steps {
                 // Displays the installed Java version.
-                bat 'java -version'
+                sh 'java -version'
                 // Displays the installed Maven version.
-                bat 'mvn -version'
+                sh 'mvn -version'
                 // Displays the installed Git version.
-                bat 'git --version'
+                sh 'git --version'
             // Ends the steps block.
             }
         // Ends the Check Tools stage.
