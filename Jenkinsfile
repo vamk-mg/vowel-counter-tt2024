@@ -52,6 +52,13 @@ pipeline {
             }
         }
 
+     stage('Debug Environment') {
+       steps {
+        sh 'echo %PATH%'
+        sh 'whoami'
+        sh 'where docker'
+       }
+     }
         // Stage 5: Build the Docker image.
         stage('Build Docker Image') {
             steps {
