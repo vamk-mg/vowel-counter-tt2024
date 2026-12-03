@@ -5,7 +5,7 @@ pipeline {
 
     // Configure required build tools in Jenkins.
     tools {
-        jdk 'JDK27'
+        jdk 'OpenJDK'
         maven 'Maven3.10.2'
     }
 
