@@ -6,7 +6,7 @@ pipeline {
     // Configure required build tools in Jenkins.
     tools {
         jdk 'JDK27'
-        maven 'Maven3.10.1'
+        maven 'Maven3.10.2'
     }
 
     // Global environment variables.
